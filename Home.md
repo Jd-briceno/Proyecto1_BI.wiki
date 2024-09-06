@@ -4,7 +4,7 @@ Objetivo: Aplicar la metodología de analítica de textos para la construcción 
 analítica alineadas con los objetivos de organizaciones en un contexto de aplicación.
 
 
-[1. Entendimiento del negocio y enfoque analítico:](https://github.com/Jd-briceno/Proyecto1_BI/wiki/1.-Entendimiento-del-negocio-y-enfoque-analítico:)
+## [1. Entendimiento del negocio y enfoque analítico:](https://github.com/Jd-briceno/Proyecto1_BI/wiki/1.-Entendimiento-del-negocio-y-enfoque-analítico:)
 
 
 # 2. Entendimiento y preparacion de los datos:
