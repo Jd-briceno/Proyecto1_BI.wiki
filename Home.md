@@ -1,4 +1,4 @@
-Wiki Proyecto 1
+# Wiki Proyecto 1
 
 Objetivo: Aplicar la metodología de analítica de textos para la construcción de soluciones de
 analítica alineadas con los objetivos de organizaciones en un contexto de aplicación.
